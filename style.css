@@ -494,29 +494,24 @@ footer h3 {
     }
 
     .menu-toggle {
-        display: block;
+    display: none;
     }
 
     nav {
-        display: none;
-        position: absolute;
-        top: 85px;
-        left: 0;
-        width: 100%;
-        background: white;
-        flex-direction: column;
-        gap: 0;
-        box-shadow: 0 5px 10px rgba(0,0,0,0.08);
-    }
-
-    nav.show {
         display: flex;
+        position: static;
+        flex-direction: row;
+        gap: 10px;
+        background: white;
+        box-shadow: none;
+        width: auto;
     }
 
     nav a {
+        font-size: 10px;
+        padding: 5px 2px;
         text-align: center;
-        padding: 17px;
-        border-top: 1px solid #ffe4f1;
+        border: none;
     }
 
     .hero-content {
