@@ -562,3 +562,42 @@ footer h3 {
         width: 100%;
     }
 }
+
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        background: white;
+        box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 15px;
+        text-align: center;
+        border-bottom: 1px solid #ffe5f1;
+    }
+}
+
+html {
+    scroll-behavior: auto;
+}
+
+body {
+    overflow-x: hidden;
+}
