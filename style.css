@@ -566,31 +566,42 @@ footer h3 {
 
 @media (max-width: 768px) {
 
+    header {
+        padding: 0 3%;
+        height: 85px;
+    }
+
+    .brand {
+        font-size: 13px;
+        gap: 5px;
+    }
+
+    .brand img {
+        width: 40px;
+        height: 40px;
+    }
+
     .menu-toggle {
-        display: block;
+        display: none !important;
     }
 
     nav {
-        display: none;
-        position: absolute;
-        top: 85px;
-        left: 0;
-        width: 100%;
-        flex-direction: column;
-        gap: 0;
-        background: white;
-        box-shadow: 0 5px 12px rgba(0,0,0,0.08);
-    }
-
-    nav.show {
-        display: flex;
+        display: flex !important;
+        position: static;
+        flex-direction: row;
+        gap: 10px;
+        width: auto;
+        background: transparent;
+        box-shadow: none;
     }
 
     nav a {
-        font-size: 13px;
-        padding: 15px;
+        display: inline-block;
+        font-size: 10px;
+        padding: 5px 0;
         text-align: center;
-        border-bottom: 1px solid #ffe5f1;
+        white-space: nowrap;
+        border: none;
     }
 }
 
